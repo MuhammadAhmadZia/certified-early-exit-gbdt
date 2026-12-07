@@ -1,0 +1,38 @@
+{
+  "H1 exact saves <15% nodes (large)": [
+    "0.0782",
+    true
+  ],
+  "H2a certified saves >=40% nodes (large, median)": [
+    "0.6871",
+    true
+  ],
+  "H2b test FN-flip <= budget in >=90% of runs (all datasets)": [
+    "0.9852",
+    true
+  ],
+  "H2c max |change in sens/spec| <= 0.002 (large)": [
+    "0.00261",
+    false
+  ],
+  "H2b' FN-flip <= budget among certified-beyond-exact runs": [
+    "(np.float64(0.9664), 119)",
+    true
+  ],
+  "H4 certified share: <2303 cal positives vs >= 4605": [
+    "(np.float64(0.0), np.float64(0.983))",
+    true
+  ],
+  "H5 certified latency speedup >=1.5x (large, median)": [
+    "2.0",
+    true
+  ],
+  "H3a exact exit gives no speedup (max speedup <1.1x on every dataset)": [
+    "1.044",
+    true
+  ],
+  "H3b speedup >1 only when savings >=25%: (share >1 below, share >1 above)": [
+    "(np.float64(0.5), np.float64(0.4))",
+    false
+  ]
+}

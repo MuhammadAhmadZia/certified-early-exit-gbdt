@@ -1,0 +1,3 @@
+dataset,method,check_every,us_full,us_exit,speedup,trees_saved,n_fn_flip,n_fp_flip,cpu
+sepsis_nor,certified,1,2.3070969999935187,1.2221566999869538,1.8877260174723474,0.7896035714285714,6,12,Intel(R) Xeon(R) CPU @ 2.20GHz
+sepsis_nor,certified,4,2.3070969999935187,1.0110165000696725,2.2819578116030046,0.6898428571428572,6,4,Intel(R) Xeon(R) CPU @ 2.20GHz

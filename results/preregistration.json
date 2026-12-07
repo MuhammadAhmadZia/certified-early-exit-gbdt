@@ -1,0 +1,93 @@
+{
+  "title": "Certified early exit for gradient-boosted clinical risk models",
+  "H1": "Price of exactness: worst-case exact exit saves <15% of nodes (median over large datasets, sens90, all libs).",
+  "H2": "Certified savings: under the primary budget (FN<=0.1%, FP<=1%, delta=0.1) the certified exit saves >=40% of nodes (median over large datasets), test missed-positive flip rate <= 0.1% in >=90% of runs, and sensitivity/specificity versus ground truth change by <=0.002.",
+  "H3": "Break-even: early exit only reduces compiled latency when node savings exceed roughly 25%; exact exit gives no speedup.",
+  "exploratory": "E1: trees saved vs nodes saved (smoke tests: nearly equal for early-stopped models). E2: Youden operating point.",
+  "H4": "Sample law: certification beyond exact needs about ln(1/delta)/alpha full-model positives (and negatives for the FP side) in the unlabeled calibration set; below that it falls back to exact. Savings rise with calibration size.",
+  "H5": "Latency: certified exit gives >=1.5x compiled per-patient speedup for LightGBM on large datasets.",
+  "large_datasets": "n >= 50,000 rows",
+  "falsifiers": "H2 fails if median node saving <40% or validity <90%; H5 fails if median speedup <1.5x.",
+  "config": {
+    "datasets": [
+      "cdc_diabetes",
+      "brfss_heart",
+      "diabetes130",
+      "sepsis",
+      "nhanes1",
+      "support2",
+      "heart_failure",
+      "pima",
+      "breast_cancer"
+    ],
+    "libs": [
+      "lgb",
+      "xgb",
+      "cb"
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "test_frac": 0.25,
+    "max_trees": 2000,
+    "learning_rate": 0.05,
+    "early_stopping_rounds": 50,
+    "lgb_num_leaves": 31,
+    "xgb_max_depth": 6,
+    "cb_depth": 6,
+    "operating_points": {
+      "sens90": 0.9,
+      "youden": null
+    },
+    "n_bins": 5,
+    "grid": [
+      "exact",
+      0.0,
+      0.0001,
+      0.0003,
+      0.001,
+      0.003,
+      0.01,
+      0.03
+    ],
+    "budgets": {
+      "primary": [
+        0.001,
+        0.01
+      ],
+      "strict": [
+        0.0005,
+        0.005
+      ],
+      "relaxed": [
+        0.005,
+        0.02
+      ]
+    },
+    "delta": 0.1,
+    "cal_fracs": [
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "latency_rows": 20000,
+    "latency_reps": 7,
+    "latency_check_every": [
+      1,
+      4
+    ]
+  },
+  "config_hash": "3f3f3d69c561",
+  "frozen_at": "2026-12-01 15:21:16"
+}

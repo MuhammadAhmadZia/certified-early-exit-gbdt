@@ -1,0 +1,16 @@
+{
+  "status": "secondary analyses, specified after the pre-registered run",
+  "started": "2026-12-02 04:55:25",
+  "parts": [
+    "A sepsis_nor rerun of main protocol",
+    "B baselines/shift/delta/net benefit/hybrid",
+    "C batch latency",
+    "D summary"
+  ],
+  "large_datasets": [
+    "cdc_diabetes",
+    "brfss_heart",
+    "diabetes130",
+    "sepsis_nor"
+  ]
+}

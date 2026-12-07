@@ -1,0 +1,56 @@
+{
+  "cdc_diabetes": {
+    "n": 253680,
+    "d": 21,
+    "prevalence": 0.13933301797540207,
+    "grouped": false
+  },
+  "brfss_heart": {
+    "n": 253680,
+    "d": 21,
+    "prevalence": 0.09418558814254178,
+    "grouped": false
+  },
+  "diabetes130": {
+    "n": 101766,
+    "d": 46,
+    "prevalence": 0.11159915885462728,
+    "grouped": true
+  },
+  "sepsis": {
+    "n": 110341,
+    "d": 3,
+    "prevalence": 0.07367161798424883,
+    "grouped": false
+  },
+  "nhanes1": {
+    "n": 14240,
+    "d": 79,
+    "prevalence": 0.1472612359550562,
+    "grouped": false
+  },
+  "support2": {
+    "n": 9105,
+    "d": 29,
+    "prevalence": 0.2591982427237781,
+    "grouped": false
+  },
+  "heart_failure": {
+    "n": 299,
+    "d": 11,
+    "prevalence": 0.3210702341137124,
+    "grouped": false
+  },
+  "pima": {
+    "n": 768,
+    "d": 8,
+    "prevalence": 0.3489583333333333,
+    "grouped": false
+  },
+  "breast_cancer": {
+    "n": 569,
+    "d": 30,
+    "prevalence": 0.37258347978910367,
+    "grouped": false
+  }
+}
