@@ -1,0 +1,56 @@
+{
+  "title": "Replication package for certified early exit for efficient gradient-boosted clinical models with missed-case guarantees",
+  "upload_type": "software",
+  "description": "Notebooks, frozen pre-registration, dataset snapshots and all per-run results for a study of certified early exit in gradient-boosted decision trees for clinical risk scoring. An exact exit rule based on worst-case leaf bounds is compared with a certified rule whose stopping bands are learned from unlabeled records and certified by fixed-sequence Learn-then-Test, on nine public health datasets with LightGBM, XGBoost and CatBoost over ten seeds.",
+  "creators": [
+    {
+      "name": "Innab, Nisreen",
+      "affiliation": "AlMaarefa University, Diriyah, Saudi Arabia"
+    },
+    {
+      "name": "Zia, Muhammad Ahmad",
+      "affiliation": "The University of Lahore, Lahore, Pakistan",
+      "orcid": "0000-0002-3208-6246"
+    },
+    {
+      "name": "Ikram, Atif",
+      "affiliation": "The University of Lahore, Lahore, Pakistan; Universiti Malaysia Terengganu, Kuala Terengganu, Malaysia",
+      "orcid": "0000-0003-0784-0558"
+    },
+    {
+      "name": "Mir, Shamaila Rasheed",
+      "affiliation": "University of Hail, Hail, Saudi Arabia"
+    },
+    {
+      "name": "Elzaghmouri, Bassam",
+      "affiliation": "Al-Ahliyya Amman University, Amman, Jordan",
+      "orcid": "0000-0002-0844-9043"
+    },
+    {
+      "name": "Hasrat, Imran Riaz",
+      "affiliation": "The University of Lahore, Lahore, Pakistan"
+    },
+    {
+      "name": "Naeem, Muhammad",
+      "affiliation": "Mälardalen University, Västerås, Sweden"
+    },
+    {
+      "name": "Ghazal, Taher M.",
+      "affiliation": "Al-Ahliyya Amman University, Amman, Jordan; Sohar University, Sohar, Oman; Universiti Kebangsaan Malaysia, Bangi, Malaysia"
+    }
+  ],
+  "license": "mit",
+  "keywords": [
+    "early exit",
+    "gradient boosting",
+    "Learn-then-Test",
+    "clinical risk models",
+    "efficient inference",
+    "LightGBM",
+    "XGBoost",
+    "CatBoost",
+    "reproducibility"
+  ],
+  "access_right": "open",
+  "version": "1.0.0"
+}
