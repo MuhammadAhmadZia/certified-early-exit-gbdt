@@ -1,5 +1,7 @@
 # Certified Early Exit for Efficient Gradient-Boosted Clinical Models With Missed-Case Guarantees
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24922396.svg)](https://doi.org/10.5281/zenodo.24922396)
+
 Replication package for the paper of the same title. It holds the two Colab notebooks that produced every result, the frozen pre-registration, the dataset snapshots used by every seed, all per-run results, the summary tables and the scripts that draw the paper's figures.
 
 The study asks whether a gradient-boosted model can stop scoring a patient before the last tree while keeping a stated limit on how often the early decision differs from the full model's. An exact rule based on worst-case leaf bounds is compared with a certified rule whose stopping bands are learned from unlabeled records and certified by fixed-sequence Learn-then-Test (missed positives at most 0.1%, false alarms at most 1%, 90% confidence). It covers nine public health datasets, LightGBM, XGBoost and CatBoost, and ten seeds (270 runs).
@@ -74,7 +76,7 @@ The UCI download of Sepsis Survival Minimal Clinical Records bundles the 110,204
 
 If you use this package, please cite it together with the paper.
 
-Innab, N.; Zia, M.A.; Ikram, A.; Mir, S.R.; Elzaghmouri, B.; Hasrat, I.R.; Naeem, M.; Ghazal, T.M. Replication Package for Certified Early Exit for Efficient Gradient-Boosted Clinical Models With Missed-Case Guarantees, Version 1.0.0; Zenodo, 2026.
+Innab, N.; Zia, M.A.; Ikram, A.; Mir, S.R.; Elzaghmouri, B.; Hasrat, I.R.; Naeem, M.; Ghazal, T.M. Replication Package for Certified Early Exit for Efficient Gradient-Boosted Clinical Models With Missed-Case Guarantees, Version 1.0.0; Zenodo, 2026. https://doi.org/10.5281/zenodo.24922396
 
 Citation metadata is also in `CITATION.cff`.
 
